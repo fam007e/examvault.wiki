@@ -34,7 +34,7 @@ examvault
   **[syllabus]_[session]_[qp]_[variant]_Fig_[x]_[y].png**
 
 Example:  
-`4024_w24_qp_11_Fig_1_2.png` refers to Fig. 1.2 of Winter 2024, Paper 1, Variant 1 of O-Level Physics.
+`5054_w24_qp_11_Fig_1_2.png` refers to Fig. 1.2 of Winter 2024, Paper 1, Variant 1 of O-Level Physics.
 
 ---
 
