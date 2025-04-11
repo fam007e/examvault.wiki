@@ -1,3 +1,4 @@
+# 🤝 Contributing to ExamVault
 Welcome to **ExamVault** — a community-driven platform for organizing and practicing past paper questions for O/A Level and IGCSE exams. Whether you're a student, educator, or developer, your help makes this project better for everyone.
 
 ---
