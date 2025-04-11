@@ -40,7 +40,7 @@ Example:
 
 ## 🤝 Contributing
 
-- Want to help build the ultimate exam preparation vault? Head to the [Contributing Guide](./Contributing) to get started!
+- Want to help build the ultimate exam preparation vault? Head to the [Contributing Guide](./Contributing to ExamVault) to get started!
 - Join discussions and submit pull requests to add/edit papers, improve formatting, and help organize topics.
 
 ---
